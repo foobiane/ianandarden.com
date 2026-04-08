@@ -1,5 +1,7 @@
 # [ianandarden.com](ianandarden.com): A no-frills social network made by roommates, for anyone, really
 
+![image](site.png)
+
 ## Premise
 
 You open your phone for the fifteenth time in one hour. Instagram Reels/TikTok/YouTube Shorts/... appears on your screen. Amidst the noise and chaos of the app, you realize that *there is no human connection here*. Dismayed, you consider throwing your phone away and becoming a Scottish sheep farmer.
@@ -8,7 +10,7 @@ Fear not, weary traveler. We present to you: **ianandarden.com**.
 
 ## Social Media, Simplified
 
-ianandarden.com is a wrapper for a shared Google Driver folder. Only those who request access (by emailing [ianandarden.com@gmail.com](mailto:ianandarden.com@gmail.com)) are allowed to put things in the folder. 
+ianandarden.com is a wrapper for a shared Google Drive folder. Only those who request access (by emailing [ianandarden.com@gmail.com](mailto:ianandarden.com@gmail.com)) are allowed to put things in the folder. 
 
 That's it.
 
